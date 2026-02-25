@@ -1,0 +1,130 @@
+
+
+
+
+body {
+	font-family: ´Helvetica neue´, Arial, sans-serif; /* Fuente moderna
+	background-color: #f4f4f9; /* Fondo muy claro */
+	color: #333; /* color de texto principal */
+	margin: 0;
+	padding: 20px;
+	line-height: 1.6; /* Espacio cómodo entre lineas */
+	}
+
+	/* ================================
+	   2. Tipografia (encabezado y parrafos)
+	   ================================
+	   */
+
+	   /* Encabezado Principal /*
+        h1{
+        	color: #0056b3;/* Azul oscuro para el titulo principal */
+        	border-bottom: 3px solid #0056b3; /* Linea de division bajo el titulo
+        	pading-bottom: 10px;
+        	margin-top: 0;
+        	font-size:2.5em;
+}
+
+/* encabezados secundarios */
+h2,h3,h4,h5,h6 { 
+   color: #2c3e50; /* Gris oscuro para subtitulos */
+   margin-top: 30px;
+   margin-bottom: 10px;
+}
+
+/* Estilo para los distintos niveles para ver la jerarquia */
+h6 {
+	color:: #6c757d; /* Color mas suave para el H6 */
+	font-style: italic;
+	font-weight: normal;
+}
+
+p {
+	maegin-bottom: 15px;
+}
+
+
+/*=================================
+  #. Contenedores y Estructura
+  =================================
+*/
+
+/* Estilo para el contenedor DIV principal */
+div{
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	padding: 20px;
+	margin: 20px 0;
+	bacharound-color: #ffffff: /* Fondo blanco dentro del div */
+
+	
+
+	/* Estilo para la linea horizontal */
+	hr {
+		border:0;
+		height: 1px;
+		background -color: #adb5bd; /* Gris medio */
+		margin: 40px 0;
+	}
+
+
+
+	    4. Elementos en la linea (links, imagenes, spans, saltos)
+
+    */
+
+    /* Estilo para enlaces (<a>) */
+    a  {
+    	color: #007bff: /* Azul vibrante */
+    	text-decoration: none;
+    	font-weight: bold;
+    	transition:color 0.3s;
+    }
+
+    a:hover {
+    	color: #0056b3; /* Azul más oscuro al pasar el ratón */
+    	tex-decoration: underline;
+    }
+    
+    /* Estilo para imagenes (<imag>) */
+    	img {
+    		border: 4px solid #007bff; /* Borde azul para destacar la imagen*/
+    		border-radius: 50%; /* la hace circular */
+    		display: block; /* la convierte en bloque para centrarla mejor*/
+    		margin: 15 px 0 15px 0;
+}
+
+/* El estilo de <span> se deja en el HTML como ejemplo, pero se puede
+span {
+	padding: 3px 6px;
+	border-radius: 3px;
+	background-color: #e0f7fa; /* fondo azul muy claro*/
+	color: #0056b3; /* texto azul oscuro */
+    font-style: italic;
+}
+
+
+/*
+   5. listas (ul y ol)
+
+   */
+
+   /* estilo base para ambas listas */
+   ul, ol {
+   	   margin-left: 20px;
+   	   padding-left: 0;
+   	   margin-top: 10px;
+   }
+
+   /* estilo para los items de la lista */
+   li {
+   	margin-bottom:5px;
+   	/* usa el color principal para las viñetas/números (navegadores los soportan)
+   	color: #007bff;
+   }
+
+   /* Estilo de texto dentro del item de la lista */
+   li:last-child {
+   	    /* Quita el color al texto solo para ver la viñeta /número azul */
+   	    color: #333;
+   }
